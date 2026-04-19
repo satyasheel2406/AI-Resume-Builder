@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+spacy
+transformers
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
